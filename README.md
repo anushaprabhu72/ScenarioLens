@@ -78,59 +78,6 @@ ScenarioLens produces:
 - Information still required
 - Limitations
 
-See the `outputs` folder for a complete example.
-
-## Screenshots
-
-### 1. Input Assumptions
-
-![Input assumptions](screenshots/01-input-assumptions.png)
-
-### 2. Scenario Comparison
-
-![Scenario comparison](screenshots/02-scenario-comparison.png)
-
-### 3. Key Drivers
-
-ScenarioLens Complete Guide
-
-![Key drivers](screenshots/03-key-drivers.png)
-
-### 4. Management Actions
-
-![Management actions](screenshots/04-management-actions.png)
-
-### 5. Information Still Required
-
-![Information required](screenshots/05-information-required.png)
-
-## Prompt Design Principles
-
-ScenarioLens was designed to:
-- Separate assumptions from calculations
-- Avoid presenting scenarios as forecasts
-- Label AI-proposed assumptions as illustrative
-- Request missing business context
-- Explain the relationship between assumptions and results
-- Highlight uncertainty
-- Produce concise, management-ready analysis
-
-The detailed instructions are available in the `prompts` folder.
-
-## Testing
-
-The assistant was tested using:
-- Complete three-scenario models
-- Missing assumptions
-- Downside operating losses
-- Aggressive upside assumptions
-- Zero-revenue scenarios
-- Conflicting assumptions
-- One-variable sensitivity analysis
-- Incomplete business context
-
-The test cases and results are documented in the `testing` folder.
-
 ## Key Learning
 
 Building ScenarioLens reinforced that AI can calculate and compare financial outcomes
@@ -167,17 +114,9 @@ ScenarioLens Complete Guide
 - Scenario trigger monitoring
 - Industry-specific assumption libraries
 
-## Tools Used
 
-- ChatGPT Custom GPT
-- Microsoft Excel
-- GitHub
+## Try the Assistant: https://chatgpt.com/g/g-6a79ae02e03481919b8644cd82663bf1-scenariolens
 
-## Try the Assistant
-
-[Open ScenarioLens](PASTE-GPT-LINK-HERE)
-
-## Disclaimer
 
 This project is a portfolio demonstration created using fictional data. It does not
 constitute financial advice and is not intended to replace professional review,
